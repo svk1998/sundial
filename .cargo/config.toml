@@ -1,0 +1,4 @@
+# Link the C runtime statically so sundial.exe runs on machines without the
+# Visual C++ Redistributable (winget validation failed with STATUS_DLL_NOT_FOUND).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
